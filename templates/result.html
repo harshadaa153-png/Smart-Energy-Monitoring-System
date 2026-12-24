@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bill Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Electricity Bill Result</h1>
+
+    <h2>Total Units: {{ units }}</h2>
+
+    <h2>Rate Per Unit: ₹{{ rate }}</h2>
+
+    <h1>Total Bill: ₹{{ bill }}</h1>
+
+    <br>
+
+    <a href="/">
+        <button>Go Back to Dashboard</button>
+    </a>
+
+</body>
+</html>

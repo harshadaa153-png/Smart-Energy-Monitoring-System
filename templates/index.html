@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Energy Monitoring</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Smart Energy Monitoring System</h1>
+
+    <p>Welcome, {{ session.username }}!</p>
+
+    <a href="/logout">Logout</a>
+
+    <p>Electricity Consumption Dashboard</p>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Energy Monitoring</h3>
+            <p>Monitor your electricity usage.</p>
+        </div>
+
+        <div class="card">
+            <h3>Electricity Rate</h3>
+            <p>₹8 Per Unit</p>
+        </div>
+
+        <div class="card">
+            <h3>Usage History</h3>
+            <p>Check your previous electricity records.</p>
+            <a href="/history">View Usage History</a>
+        </div>
+
+        <div class="card">
+            <h3>Monthly Analysis</h3>
+            <p>View your monthly electricity consumption.</p>
+            <a href="/graph">View Monthly Graph</a>
+        </div>
+
+    </div>
+
+    <h2>Calculate Your Electricity Bill</h2>
+
+    <form action="/calculate" method="POST">
+
+        <input type="number"
+               name="units"
+               placeholder="Enter electricity units"
+               min="0.01"
+               step="0.01"
+               required>
+
+        <br><br>
+
+        <button type="submit">Calculate Bill</button>
+
+    </form>
+
+</body>
+</html>

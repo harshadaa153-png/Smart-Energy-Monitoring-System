@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Monthly Energy Graph</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Monthly Electricity Consumption</h1>
+
+    <p>Analyze your monthly electricity usage.</p>
+
+    <img src="{{ url_for('static', filename='monthly_usage.png') }}"
+         alt="Monthly Electricity Graph"
+         style="width:80%; max-width:800px;">
+
+    <br><br>
+
+    <a href="/">Back to Dashboard</a>
+
+</body>
+</html>
